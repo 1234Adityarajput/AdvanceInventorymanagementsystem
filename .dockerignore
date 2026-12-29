@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+.env.example
+render.yaml
+README.md
+inventory-management-system/screenshots
+inventory-management-system/README.md
+inventory-management-system/readme.txt
+inventory-management-system/LICENSE.md
